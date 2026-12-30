@@ -1,0 +1,6 @@
+{
+  "name": "RoutePulse",
+  "description": "Traffic routing, GeoNode proxy scraping and validation, browser profile management, and automation workbench.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

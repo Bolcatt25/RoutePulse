@@ -1,0 +1,92 @@
+{
+  "name": "react-example",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "dev": "tsx server.ts",
+    "build": "vite build",
+    "build:server": "esbuild server.ts --bundle --platform=node --format=esm --packages=external --outfile=build/server.mjs",
+    "install:chromium": "node scripts/install-chromium.mjs",
+    "desktop:build": "npm run build && npm run build:server",
+    "desktop:start": "npm run desktop:build && electron electron/main.cjs",
+    "desktop:exe": "npm run install:chromium && npm run desktop:build && electron-builder --win",
+    "start": "node server.ts",
+    "preview": "vite preview",
+    "clean": "rm -rf dist build dist-electron server.js",
+    "lint": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@google/genai": "^2.4.0",
+    "@tailwindcss/vite": "^4.3.3",
+    "@vitejs/plugin-react": "^6.1.1",
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2",
+    "lucide-react": "^0.546.0",
+    "playwright": "^1.66.1",
+    "react": "^19.0.1",
+    "react-dom": "^19.0.1",
+    "recharts": "^3.11.3",
+    "vite": "^8.3.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.14.0",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "autoprefixer": "^10.4.21",
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0",
+    "esbuild": "^0.25.0",
+    "tailwindcss": "^4.3.3",
+    "tsx": "^4.21.0",
+    "typescript": "^7.0.2"
+  },
+  "build": {
+    "appId": "com.routepulse.desktop",
+    "productName": "RoutePulse",
+    "copyright": "Copyright © 2026 Route Pulse. All Rights Reserved.",
+    "asar": false,
+    "directories": {
+      "output": "dist-electron"
+    },
+    "files": [
+      "dist/**/*",
+      "build/**/*",
+      "electron/**/*",
+      "assets/branding/**/*",
+      "package.json",
+      "!src/**/*",
+      "!server/**/*",
+      "!shared/**/*",
+      "!data/**/*",
+      "!docs/**/*",
+      "!vendor/**/*",
+      "!.env*",
+      "!vite.config.ts",
+      "!tsconfig.json",
+      "!bun.lock"
+    ],
+    "extraResources": [
+      {
+        "from": "vendor/ms-playwright",
+        "to": "ms-playwright"
+      }
+    ],
+    "win": {
+      "icon": "assets/branding/routepulse.ico",
+      "target": [
+        "nsis",
+        "portable"
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true
+    }
+  }
+}

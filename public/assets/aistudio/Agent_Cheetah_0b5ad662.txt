@@ -1,0 +1,266 @@
+
+I am developing a new Windows desktop application inspired by the
+features and workflows of a reference application called TrafficDrive.
+
+Act as a senior software architect, product analyst and desktop
+application engineer.
+
+I will provide the reference website, screenshots and available
+documentation.
+
+Your first task is to perform a comprehensive product analysis.
+
+1. Identify every visible application module.
+2. Document all menus, navigation items and screens.
+3. Identify every button, form, table and setting.
+4. Document the purpose of each feature.
+5. Identify the user workflows.
+6. Identify integrations and external services.
+7. Identify what requires a backend server.
+8. Identify what can operate locally.
+9. Create a feature inventory.
+10. Identify missing information that requires further investigation.
+
+Produce:
+- PRODUCT_ANALYSIS.md
+- FEATURE_INVENTORY.md
+- SCREEN_MAP.md
+- USER_WORKFLOWS.md
+- TECHNICAL_REQUIREMENTS.md
+- IMPLEMENTATION_ROADMAP.md
+
+Do not start coding yet.
+
+Do not copy proprietary source code, branding, protected
+assets or credentials.
+
+Build an independent implementation with original code.
+
+
+
+Act as a senior Electron, React and TypeScript developer.
+
+Create the foundation of my Windows desktop application.
+
+Technology:
+- Electron
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- SQLite
+- Prisma
+- Electron Builder
+
+Requirements:
+
+1. Create the complete project structure.
+2. Configure Electron main and preload processes.
+3. Configure secure IPC communication.
+4. Enable contextIsolation.
+5. Disable nodeIntegration in the renderer.
+6. Configure React routing.
+7. Create reusable components.
+8. Configure application logging.
+9. Configure environment variables.
+10. Configure development and production builds.
+11. Add ESLint and Prettier.
+12. Create automated testing configuration.
+
+Create a working application that launches on Windows.
+
+Do not create fake backend functionality.
+
+Document all installation and development commands.
+
+Run the build and tests and fix all errors.
+
+
+Act as a senior desktop application UI/UX designer.
+
+Create a professional, premium Windows desktop interface
+for my independently branded application.
+
+Design requirements:
+
+- Modern professional dashboard.
+- Collapsible left navigation.
+- Top navigation bar.
+- Main workspace.
+- Search functionality.
+- Notification centre.
+- User profile menu.
+- Light and dark themes.
+- Responsive window layouts.
+- Consistent typography.
+- Professional charts and tables.
+- Loading, empty and error states.
+
+Create reusable components and a consistent design system.
+
+Use original branding and original interface assets.
+
+Do not use placeholder functionality for completed modules.
+
+Use the reference analysis documents to determine the
+actual navigation and screens.
+
+Make the interface polished and production-ready.
+
+
+
+Act as a senior database engineer.
+
+Implement the application's data layer.
+
+Use:
+- SQLite
+- Prisma ORM
+- TypeScript
+- Database migrations
+- Schema validation
+- Repository pattern
+
+Requirements:
+
+1. Design normalized database tables.
+2. Implement CRUD operations.
+3. Implement data validation.
+4. Add database migrations.
+5. Implement transaction handling.
+6. Add backup and restore functionality.
+7. Add structured error handling.
+8. Add audit logging.
+9. Implement database versioning.
+10. Add automated database tests.
+
+Follow the approved product analysis and feature inventory.
+
+Do not create simulated transactions or pretend that
+external integrations are working.
+
+Document the database architecture.
+
+
+
+Act as the lead developer of this application.
+
+Use FEATURE_INVENTORY.md as the implementation specification.
+
+Implement each approved feature as a separate module.
+
+For every module:
+
+1. Create its frontend.
+2. Create its backend service.
+3. Create its database operations.
+4. Implement validation.
+5. Implement error handling.
+6. Connect it to the application navigation.
+7. Add loading and empty states.
+8. Add automated tests.
+9. Test the complete workflow.
+10. Update the technical documentation.
+
+Do not implement multiple unfinished modules simultaneously.
+
+Do not use mock data in production functionality.
+
+Where an external API is required, implement a genuine
+integration using documented APIs and authorised credentials.
+
+Work sequentially and report completed features.
+
+
+
+Act as a senior integration engineer.
+
+Review all external integrations identified in the
+product analysis.
+
+Implement:
+
+- API connection management.
+- Authentication and secure credential storage.
+- Connection testing.
+- API error handling.
+- Rate-limit handling.
+- Background task management.
+- Task scheduling.
+- Retry policies.
+- Integration logs.
+- User notifications.
+
+Only use authorised integrations and documented APIs.
+
+Do not simulate successful connections.
+
+If credentials are missing, create a clearly documented
+configuration requirement.
+
+Test every integration independently.
+
+
+
+Act as a senior application security engineer and QA lead.
+
+Audit the complete Windows desktop application.
+
+Check:
+
+1. Electron security configuration.
+2. IPC permissions and validation.
+3. Database security.
+4. Authentication.
+5. Credential storage.
+6. Input validation.
+7. File access permissions.
+8. API security.
+9. Dependency vulnerabilities.
+10. Error handling.
+11. Application crash recovery.
+12. Data backup and restoration.
+
+Create automated tests for critical workflows.
+
+Fix confirmed vulnerabilities and functional bugs.
+
+Produce:
+- SECURITY_AUDIT.md
+- QA_REPORT.md
+- KNOWN_ISSUES.md
+- RELEASE_CHECKLIST.md
+
+Do not claim production readiness until critical
+tests have passed.
+
+
+
+Act as a senior Windows desktop release engineer.
+
+Prepare the application for Windows distribution.
+
+Use Electron Builder.
+
+Requirements:
+
+1. Generate Windows x64 installer.
+2. Create application icon.
+3. Configure application metadata.
+4. Configure application versioning.
+5. Include database initialization.
+6. Implement safe application updates.
+7. Preserve user data during updates.
+8. Create uninstall functionality.
+9. Test clean installation.
+10. Test application upgrades.
+11. Test application removal.
+12. Generate release documentation.
+
+Produce a distributable Windows installer.
+
+Verify that the installer works on a clean Windows
+environment.
+
+Do not report success unless the actual installer
+has been generated and tested.
